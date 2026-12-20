@@ -38,6 +38,7 @@ Knowledge base + AI. Store everything, find anything, synthesize on demand.
 | [Khoj](https://github.com/khoj-ai/khoj) | Self-hosted AI second brain. Semantic search over your notes, PDFs, docs. Custom agents, automations, offline LLM support. Obsidian plugin. | 20K+ |
 | [Letta-Obsidian](https://github.com/letta-ai/letta-obsidian) | Vault-aware agents with persistent memory. Your Obsidian notes become AI context. | - |
 | [Mem](https://mem.ai) | AI-driven auto-organization. Captures notes, auto-tags, instant search across all content. | - |
+| [ReMynd](https://remyndai.com) | macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support. | - |
 | [Saner.AI](https://saner.ai) | AI inbox that captures notes/emails, auto-tags, turns thoughts into tasks. Unified organization. | - |
 | [Minimal Second Brain](https://github.com/gokhanarkan/minimal-second-brain) | AI-native Obsidian vault template. Structure for knowledge management with AI integration. | - |
 
